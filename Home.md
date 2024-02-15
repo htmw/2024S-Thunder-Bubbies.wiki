@@ -1,0 +1,78 @@
+# DermAI - Pace University Capstone Project
+
+***
+
+## Project Description
+
+DermAI is a next-generation mobile Application that is designed to keep easy to use and get accurate diagnosis reports. It uses the latest deep learning model for detection of skin disease which powers the application. The Application is built with react native which gives a seamless cross-platform experience and the backend is supported by node js and flask. Use of TensorFlow is for deep learning and Firebase is used for authentication and database management. Digiocean is used for deploying the backend services to allow DermAI to give real-time results in dermatological reports.
+
+***
+
+## Team Members
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/1.jpeg?raw=true" width="250"><br />Bhargava Chilukuri(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/2.jpeg?raw=true" width="250"><br />Manoj Kumar Madhavarapu(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/3.jpeg?raw=true" width="250"><br />Srinath Madagoni(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/4.jpeg?raw=true" width="250"><br />Sai Praneeth Chagiri(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/5.jpeg?raw=true" width="250"><br />Akshara Uppu(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/6.jpeg?raw=true" width="250"><br />Kushal Arya Neela(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/7.jpeg?raw=true" width="250"><br />Manideep Kumar Reddy Kotha(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/8.jpeg?raw=true" width="250"><br />Jagadeesh Mekhapothula(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+    <td align="center" valign="center"></td> 
+  </tr>
+</table>
+
+
+***
+
+## Project Design
+
+
+An overview of how you are going to implement this project goes here
+
+***
+
+### Languages and Tools
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
+
+For icons please refer - https://devicon.dev 
+ 
+***
+
+
+## CS691 - Fall 2022 Deliverables
+
+
+### Presentations (Sprint Reviews)
+1. [Watch Deliverable 1 Presentation Video]() 
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
+
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Completed Tasks]()
+
+### Team Working Agreement
+
+[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+
+
+***
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/> 
+[Persona 3]()
