@@ -31,12 +31,6 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 
 ***
 
-## Project Design
-
-
-An overview of how you are going to implement this project goes here
-
-***
 
 ### Languages and Tools
 
@@ -64,14 +58,15 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/https://youtu.be/UcRDzJShr_c)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/delveriable%201.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/delveriable%201%20(1).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
+### Retrospectives
+
+1. [Watch Retrospective 1](https://youtu.be/wz--A70Z0mE)
 
 
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Completed Tasks]()
 
 ### Team Working Agreement
 
