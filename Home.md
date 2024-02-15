@@ -75,7 +75,7 @@ For icons please refer - https://devicon.dev
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20Agreement/TEAM%20WORKING%20AGREEMENT.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20Agreement/TEAM%20WORKING%20AGREEMENT.docx)
 
 
 ***
