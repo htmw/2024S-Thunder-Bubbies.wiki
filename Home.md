@@ -12,7 +12,7 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/1.jpeg?raw=true" width="250"><br />Bhargava Chilukuri(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/1.jpeg?raw=true" width="250"><br />Bhargava Chilukuri(<a href="mailto:student's pace email id">student's pace </a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/2.jpeg?raw=true" width="250"><br />Manoj Kumar Madhavarapu(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/3.jpeg?raw=true" width="250"><br />Srinath Madagoni(<a href="mailto:student's pace email id">student's pace email id</a>)</td>
   </tr>
