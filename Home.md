@@ -83,7 +83,7 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=UcRDzJShr_c)
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=UcRDzJShr_c) | <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/dermAI%20Sprint%201.mp4">Download Deliverable 1 Presentation Video</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/delveriable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/delveriable%201%20(1).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
