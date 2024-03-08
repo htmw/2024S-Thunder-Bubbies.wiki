@@ -65,7 +65,6 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 ### Project Design
 <p>Login Screen</p>
 <img src="https://raw.githubusercontent.com/htmw/2024S-Thunder-Bubbies/main/UILoginScreen.png" width="250" alt="Login Screen">
-***
 
 
 ### Languages and Tools
