@@ -34,7 +34,6 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/4.jpeg?raw=true" width="250"><br />
       Sai Praneeth Chagiri(<a href="mailto:sc96731n@pace.edu">sc96731n@pace.edu</a>)
-
         Front-end Developer
     </td>
     <td align="center" valign="center">
@@ -45,7 +44,6 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/6.jpeg?raw=true" width="250"><br />
       Kushal Arya Neela(<a href="mailto:kn71972n@pace.edu">kn71972n@pace.edu</a>)
-
       Front-end Developer
     </td>
   </tr>
@@ -58,7 +56,6 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/8.jpeg?raw=true" width="250"><br />
       Jagadeesh Mekhapothula(<a href="mailto:jm00137n@pace.edu">jm00137n@pace.edu</a>)
-
       QA Tester and Backened Developer
     </td>
     <td align="center" valign="center"></td> 
