@@ -100,7 +100,7 @@ For icons please refer - https://devicon.dev
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20ppt%20docs%20%20Updated.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20Updated.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-2c. [Sprint 2 Front-End Source Code]() | [Sprint 2 Back-End Source Code]()
+<br />2c. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend)
 
 ### Retrospectives
 
