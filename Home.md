@@ -105,7 +105,7 @@ For icons please refer - https://devicon.dev
 ### Retrospectives
 
 1. [Watch Retrospective 1](https://youtu.be/wz--A70Z0mE) | [Download Retrospective 1 Video]()
-2. [Watch Retrospective 2](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 2 Video]()
+2. [Watch Retrospective 2](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Retrospective/Retrospective%202%20Video.mp4)
 
 ### Sprint Burndown Charts and Completed Tasks
 
