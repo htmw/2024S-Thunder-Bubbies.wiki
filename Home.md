@@ -100,11 +100,18 @@ For icons please refer - https://devicon.dev
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20ppt%20docs%20%20Updated.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20Updated.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+2c. [Sprint 2 Front-End Source Code]() | [Sprint 2 Back-End Source Code]()
 
 ### Retrospectives
 
 1. [Watch Retrospective 1](https://youtu.be/wz--A70Z0mE) | [Download Retrospective 1 Video]()
 2. [Watch Retrospective 2](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 2 Video]()
+
+### Sprint Burndown Charts and Completed Tasks
+
+#### Sprint 2
+1. [[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
+
 
 
 ### Team Working Agreement
