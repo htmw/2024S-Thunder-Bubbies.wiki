@@ -6,7 +6,7 @@
 
 DermAI is a next-generation mobile Application that is designed to keep easy to use and get accurate diagnosis reports. It uses the latest deep learning model for detection of skin disease which powers the application. The Application is built with react native which gives a seamless cross-platform experience and the backend is supported by node js and flask. Use of TensorFlow is for deep learning and Firebase is used for authentication and database management. Digiocean is used for deploying the backend services to allow DermAI to give real-time results in dermatological reports.
 
-[Project Description as PDF]() |  [Project Description as Word Document]()
+[Project Description as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Project%20Description%20-%20Thunder%20Buddies.pdf) |  [Project Description as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Project%20Description%20-%20Thunder%20Buddies.docx)
 
 ***
 
@@ -98,8 +98,8 @@ For icons please refer - https://devicon.dev
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/delveriable%201%20(1).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20ppt%20docs%20%20Updated.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20Updated.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
 ### Retrospectives
 
@@ -129,8 +129,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/1.png)
+[Persona 1](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/1.jpeg)
 <br/>
-[Persona 2](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/2.png)
+[Persona 2](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/2.jpeg)
 <br/> 
-[Persona 3](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/3.png)
+[Persona 3](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/3.jpeg)
