@@ -104,7 +104,7 @@ For icons please refer - https://devicon.dev
 ### Retrospectives
 
 1. [Watch Retrospective 1](https://youtu.be/wz--A70Z0mE) | [Download Retrospective 1 Video]()
-2. [Watch Retrospective 2]() | [Download Retrospective 2 Video]()
+2. [Watch Retrospective 2](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 2 Video]()
 
 
 ### Team Working Agreement
@@ -115,13 +115,13 @@ For icons please refer - https://devicon.dev
 ***
 ### Architecture/UML Diagrams
 
-[Conceptual Architecture Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/architecture%20diagram.jpg)
 <br/>
-[Sequence Diagram]()
+[Sequence Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Sequence%20Diagram%20Sprint%202.jpeg)
 <br/>
-[Entity/Relationship Diagram]()
+[Entity/Relationship Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/entity%20relation%20diagram.jpeg)
 <br/>
-[Class Diagram]()
+[Class Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/class%20diagram.jpeg)
 ***
 
 
