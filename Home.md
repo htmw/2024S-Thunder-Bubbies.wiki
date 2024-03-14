@@ -97,7 +97,7 @@ For icons please refer - https://devicon.dev
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/delveriable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/delveriable%201%20(1).pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=2-Yy7y_Dhhc) | [Download Presentation 2 Video]()
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=2-Yy7y_Dhhc) | [Download Presentation 2 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/Sprint%202.mp4)
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20ppt%20docs%20%20Updated.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20Updated.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend)
