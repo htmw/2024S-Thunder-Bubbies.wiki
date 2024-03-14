@@ -143,5 +143,11 @@ For icons please refer - https://devicon.dev
 <br/> 
 [Persona 3](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/3.jpeg)
 
+### User Stories
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/User.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/User%20.xlsx)
+
+### Acceptance Criteria
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Acceptance%20criteria.xlsx)
+
 ### Application Test Cases
 [View Test Cases as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202%20.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202.xlsx)
