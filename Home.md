@@ -142,5 +142,5 @@ For icons please refer - https://devicon.dev
 <br/> 
 [Persona 3](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Personas/3.jpeg)
 
-Application Test Cases
+### Application Test Cases
 [View Test Cases as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202%20.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202.xlsx)
