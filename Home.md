@@ -87,7 +87,10 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 For icons please refer - https://devicon.dev 
  
 ***
-
+Application Manuals
+Med-X AI Technical Paper
+[View Technical Paper as PDF]()
+[Download Technical Paper as Word Document]()
 
 ## CS691 - Spring 2024 Deliverables
 
@@ -107,12 +110,14 @@ For icons please refer - https://devicon.dev
 
 1. [Watch Retrospective 1](https://youtu.be/wz--A70Z0mE) | [Download Retrospective 1 Video]()
 2. [Watch Retrospective 2](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Retrospective/Retrospective%202%20Video.mp4)
+3. [Watch Retrospective 3](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Retrospective/Retrospective%202%20Video.mp4)
 
 ### Sprint Burndown Charts and Completed Tasks
 
 #### Sprint 2
 1. [[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
-
+#### Sprint 3
+1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
 
 
 ### Team Working Agreement
