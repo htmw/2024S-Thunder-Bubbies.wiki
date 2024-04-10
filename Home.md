@@ -106,11 +106,11 @@ Med-X AI Technical Paper
 <br />2c. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend)
 <br />2d. [Watch Demo Video](https://www.youtube.com/watch?v=772bpq6nAyM) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%202.mp4)
 
-2. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=2-Yy7y_Dhhc) | [Download Presentation 3 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/Sprint%202.mp4)
-<br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20ppt%20docs%20%20Updated.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20Updated.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend)
-<br />2d. [Watch Demo Video](https://www.youtube.com/watch?v=772bpq6nAyM) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%202.mp4)
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=2-Yy7y_Dhhc) | [Download Presentation 3 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/Sprint%202.mp4)
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/Sprint3/DermAI%20Sprint%203.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/Sprint3/DermAI%20Sprint%203.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3c. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend) 
+<br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=772bpq6nAyM) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%202.mp4)
 
 ### Retrospectives
 
