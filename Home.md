@@ -106,24 +106,24 @@ Med-X AI Technical Paper
 <br />2c. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend)
 <br />2d. [Watch Demo Video](https://www.youtube.com/watch?v=772bpq6nAyM) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%202.mp4)
 
-3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=2-Yy7y_Dhhc) | [Download Presentation 3 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/Sprint%202.mp4)
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=wu-pBlhIecU) | [Download Presentation 3 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/Sprint%203.mp4)
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/Sprint3/DermAI%20Sprint%203.pdf)
-<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/Sprint3/DermAI%20Sprint%203.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/Sprint3/DermAI%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend) 
-<br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=772bpq6nAyM) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%202.mp4)
+<br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=ad0lCfY2-YI) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%203.mp4)
 
 ### Retrospectives
 
 1. [Watch Retrospective 1](https://youtu.be/wz--A70Z0mE) | [Download Retrospective 1 Video]()
 2. [Watch Retrospective 2](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Retrospective/Retrospective%202%20Video.mp4)
-3. [Watch Retrospective 3](https://www.youtube.com/watch?v=p8RP17s5XMY) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Retrospective/Retrospective%202%20Video.mp4)
+3. [Watch Retrospective 3](https://www.youtube.com/watch?v=_IeFrgBvoiY) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Retrospective/Retrospective%203.mp4)
 
 ### Sprint Burndown Charts and Completed Tasks
 
 #### Sprint 2
 1. [[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
 #### Sprint 3
-1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
+1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20chart%203.png)
 
 
 ### Team Working Agreement
