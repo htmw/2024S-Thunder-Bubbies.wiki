@@ -123,7 +123,7 @@ Derm AI Technical Paper
 #### Sprint 2
 1. [[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
 #### Sprint 3
-1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20chart%203.png)
+1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Sprint%203%20completed.png]
 
 
 ### Team Working Agreement
@@ -161,4 +161,5 @@ Derm AI Technical Paper
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Acceptance%20criteria.xlsx)
 
 ### Application Test Cases
-[View Test Cases as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202%20.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202.xlsx)
+[View Test Cases Sprint 2  as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202%20.pdf) | [Download Test Cases Sprint 2 as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202.xlsx)
+[View Test Cases Sprint 3 as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/testcases%20sprint%203.pdf) | [Download Test Cases Sprint 3  as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20sprint%203.xlsx)
