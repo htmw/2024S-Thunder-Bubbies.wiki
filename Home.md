@@ -21,41 +21,41 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/2.jpeg?raw=true" width="250"><br />
-      Manoj Kumar Madhavarapu(<a href="mailto:mm67985n@pace.edu">mm67985n@pace.edu</a>)
+      Manoj Kumar Madhavarapu(<a href="mailto:mm67985n@pace.edu">mm67985n@pace.edu</a>)(<a href="mailto:madhavarapumanoj1199@gmail.com">madhavarapumanoj1199@gmail.com</a>)
       Machine Learning Engineer
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/3.jpeg?raw=true" width="250"><br />
-      Srinath Madagoni(<a href="mailto:sm19631n@pace.edu">sm19631n@pace.edu</a>)
+      Srinath Madagoni(<a href="mailto:sm19631n@pace.edu">sm19631n@pace.edu</a>)(<a href="mailto:srinathmadagoni23@gmail.com">srinathmadagoni23@gmail.com</a>)
+
       Machine Learning Engineer
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/4.jpeg?raw=true" width="250"><br />
-      Sai Praneeth Chagiri(<a href="mailto:sc96731n@pace.edu">sc96731n@pace.edu</a>)
+      Sai Praneeth Chagiri(<a href="sc96731n@pace.edu">sc96731n@pace.edu</a>)(<a href="praneethchagiri27@gmail.com">praneethchagiri27@gmail.com</a>)
         Front-end Developer
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/5.jpeg?raw=true" width="250"><br />
-      Akshara Uppu(<a href="mailto:au29657n@pace.edu">au29657n@pace.edu</a>)
+      Akshara Uppu(<a href="mailto:au29657n@pace.edu">au29657n@pace.edu</a>)(<a href="mailto:Uppuakshara4@gmail.com">Uppuakshara4@gmail.com</a>)
       Backened Developer
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/6.jpeg?raw=true" width="250"><br />
-      Kushal Arya Neela(<a href="mailto:kn71972n@pace.edu">kn71972n@pace.edu</a>)
-      Front-end Developer
+      Kushal Arya Neela(<a href="mailto:kn71972n@pace.edu">kn71972n@pace.edu</a>)(<a href="mailto:Kushal.neela@gmail.com">Kushal.neela@gmail.com</a>)      Front-end Developer
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/7.jpeg?raw=true" width="250"><br />
-      Manideep Kumar Reddy Kotha(<a href="mailto:mk18208n@pace.edu">mk18208n@pace.edu</a>)
+      Manideep Kumar Reddy Kotha(<a href="mailto:mk18208n@pace.edu">mk18208n@pace.edu</a>)(<a href="mailto:manideepreddy0710@gmail.com">manideepreddy0710@gmail.com</a>)
       Backened Developer
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/8.jpeg?raw=true" width="250"><br />
-      Jagadeesh Mekhapothula(<a href="mailto:jm00137n@pace.edu">jm00137n@pace.edu</a>)
+      Jagadeesh Mekhapothula(<a href="mailto:jm00137n@pace.edu">jm00137n@pace.edu</a>)(<a href="mailto:jagadeeshmekhapothula@gmail.com">jagadeeshmekhapothula@gmail.com</a>)
       QA Tester and Backened Developer
     </td>
     <td align="center" valign="center"></td> 
