@@ -27,7 +27,6 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/3.jpeg?raw=true" width="250"><br />
       Srinath Madagoni(<a href="mailto:sm19631n@pace.edu">sm19631n@pace.edu</a>)(<a href="mailto:srinathmadagoni23@gmail.com">srinathmadagoni23@gmail.com</a>)
-
       Machine Learning Engineer
     </td>
   </tr>
