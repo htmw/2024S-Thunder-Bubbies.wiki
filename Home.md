@@ -17,7 +17,7 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/1.jpeg?raw=true" width="250"><br />
       Bhargava Chilukuri(<a href="mailto:bc73278n@pace.edu">bc73278n@pace.edu</a>)(<a href="mailto:bhargavachilukuri9@gmail.com">bhargavachilukuri9@gmail.com</a>)
-      Front-end Developer
+      Front-end Developer/Scrum master
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/2.jpeg?raw=true" width="250"><br />
