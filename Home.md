@@ -88,8 +88,8 @@ For icons please refer - https://devicon.dev
 ***
 Application Manuals
 Derm AI Technical Paper
-[View Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DERM%20AI%20Skin%20Disease%20Detection.pdf)
-[Download Technical Paper as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DERM%20AI%20Skin%20Disease%20Detection.docx)
+[View Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Technical%20Paper/DERM%20AI%20Skin%20Disease%20Detection.pdf)
+[Download Technical Paper as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Technical%20Paper/DERM%20AI%20Skin%20Disease%20Detection.docx)
 
 ## CS691 - Spring 2024 Deliverables
 
@@ -122,7 +122,7 @@ Derm AI Technical Paper
 #### Sprint 2
 1. [[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
 #### Sprint 3
-1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Sprint%203%20completed.png)
+1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
 
 
 ### Team Working Agreement
@@ -133,13 +133,13 @@ Derm AI Technical Paper
 ***
 ### Architecture/UML Diagrams
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/architecture%20diagram.jpg)
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/architecture%20diagram.jpg)
 <br/>
-[Sequence Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Sequence%20Diagram%20Sprint%202.jpeg)
+[Sequence Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/Sequence%20Diagram%20Sprint%202.jpeg)
 <br/>
-[Entity/Relationship Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/entity%20relation%20diagram.jpeg)
+[Entity/Relationship Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/entity%20relation%20diagram.jpeg)
 <br/>
-[Class Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/class%20diagram.jpeg)
+[Class Diagram](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/class%20diagram.jpeg)
 ***
 
 
@@ -160,5 +160,6 @@ Derm AI Technical Paper
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Acceptance%20criteria.xlsx)
 
 ### Application Test Cases
-[View Test Cases Sprint 2  as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202%20.pdf) | [Download Test Cases Sprint 2 as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202.xlsx) |
-[View Test Cases Sprint 3 as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/testcases%20sprint%203.pdf) | [Download Test Cases Sprint 3  as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20sprint%203.xlsx)
+[View Test Cases Sprint 2  as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202%20.pdf) | [Download Test Cases Sprint 2 as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/test%20cases%20Sprint%202.xlsx) 
+<br />
+[View Test Cases Sprint 3 as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Test%20Cases/testcases%20sprint%203.pdf) | [Download Test Cases Sprint 3  as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Test%20Cases/test%20cases%20sprint%203.xlsx)
