@@ -96,7 +96,7 @@ For icons please refer - https://devicon.dev
 ### User Manual
 [User Manual as PDF]() | [Download User Manual as Word Document]()
 ### API Documentation
-[API Documentation]() | [API Documentation as PDF]() | [Download API Documentation as a Word Document]()
+[API Documentation as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/API%20Documentation.pdf) | [Download API Documentation as a Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/API%20Documentation.docx)
 ### Derm AI Final Technical Paper
 [Final Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.docx">Download Final Technical Paper as Word Document</a>
 
