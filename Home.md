@@ -139,13 +139,13 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 
 ### Sprint Burndown Charts and Completed Tasks
 #### Sprint 1
-[Sprint 1 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/sprint%201%20tasks.jpeg)
+Sprint 1 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/sprint%201%20tasks.jpeg)
 #### Sprint 2
-[[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
+[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
 #### Sprint 3
-[[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
+[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
 #### Sprint 4
-[[Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/sprint%204%20burndown.png) | [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/tasks%20completed%204.jpeg)
+[Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/sprint%204%20burndown.png) | [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/tasks%20completed%204.jpeg)
 
 ### Team Working Agreement
 
