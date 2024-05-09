@@ -92,13 +92,13 @@ For icons please refer - https://devicon.dev
 
 ## Application Manuals
 ### Deployment Manual
-[Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+[Deployment Manual as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DermAI_%20Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DermAI_%20Deployment%20Manual.docx)
 ### User Manual
 [User Manual as PDF]() | [Download User Manual as Word Document]()
 ### API Documentation
-[API Documentation on Swagger](https://app.swaggerhub.com/apis-docs/PAJK87/Book-Buddy-API/1.0) | [API Documentation as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20API%20Documentation.pdf) | [Download API Documentation as a Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20API%20Documentation.docx)
+[API Documentation]() | [API Documentation as PDF]() | [Download API Documentation as a Word Document]()
 ### Derm AI Technical Paper
-[Technical Paper as PDF]() | <a id="raw-url" href=" ">Download Technical Paper as Word Document</a>
+[Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.docx">Download Technical Paper as Word Document</a>
 
 Application Manuals
 <br />
