@@ -94,7 +94,7 @@ For icons please refer - https://devicon.dev
 ### Deployment Manual
 [Deployment Manual as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DermAI_%20Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DermAI_%20Deployment%20Manual.docx)
 ### User Manual
-[User Manual as PDF]() | [Download User Manual as Word Document]()
+[User Manual as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/User%20Manual_%20DermAI%20Application.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/User%20Manual_%20DermAI%20Application.docx)
 ### API Documentation
 [API Documentation as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/API%20Documentation.pdf) | [Download API Documentation as a Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/API%20Documentation.docx)
 ### Derm AI Final Technical Paper
