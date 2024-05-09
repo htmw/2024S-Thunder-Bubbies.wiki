@@ -131,7 +131,7 @@ Derm AI Technical Paper
 #### Sprint 3
 1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
 #### Sprint 4
-1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
+1. [[Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
 
 ### Team Working Agreement
 
