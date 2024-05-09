@@ -111,7 +111,7 @@ Derm AI Technical Paper
 <br />3c. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend) 
 <br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=ad0lCfY2-YI) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%203.mp4)
 
-4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=V8qxyYGxUu8) | [Download Presentation 4 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/Sprint%203.mp4)
+4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=V8qxyYGxUu8) | [Download Presentation 4 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/retrospective-4-compressed%20(1).mp4)
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20Sprint%204.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/DermAI%20Sprint%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br />4c. [Sprint 4 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 4 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend) 
