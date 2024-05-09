@@ -97,14 +97,14 @@ For icons please refer - https://devicon.dev
 [User Manual as PDF]() | [Download User Manual as Word Document]()
 ### API Documentation
 [API Documentation]() | [API Documentation as PDF]() | [Download API Documentation as a Word Document]()
-### Derm AI Technical Paper
-[Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.docx">Download Technical Paper as Word Document</a>
+### Derm AI Final Technical Paper
+[Final Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.docx">Download Final Technical Paper as Word Document</a>
 
 Application Manuals
 <br />
 Derm AI Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection%20Technical%20Paper.pdf)
-[Download Technical Paper as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection%20Technical%20Paper.docx)
+[Download Technical Paper as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Technical%20Paper/DERM%20AI%20Skin%20Disease%20Detection.docx)
 
 ## CS691 - Spring 2024 Deliverables
 
