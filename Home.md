@@ -86,6 +86,20 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 For icons please refer - https://devicon.dev 
  
 ***
+# Derm AI - Final Artifacts
+## Final MVP Demo
+[Watch MVP Demo](https://youtu.be/v7z2baMKfqc) | [Download MVP Demo as MP4](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%204%20Presentation%20Files/MVP%20Demo.mp4)
+
+## Application Manuals
+### Deployment Manual
+[Deployment Manual as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-Deployment%20Manual.docx)
+### User Manual
+[User Manual as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20User%20Manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20User%20Manual.docx)
+### API Documentation
+[API Documentation on Swagger](https://app.swaggerhub.com/apis-docs/PAJK87/Book-Buddy-API/1.0) | [API Documentation as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20API%20Documentation.pdf) | [Download API Documentation as a Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20API%20Documentation.docx)
+### Derm AI Technical Paper
+[Technical Paper as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+
 Application Manuals
 <br />
 Derm AI Technical Paper
