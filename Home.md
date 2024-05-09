@@ -112,8 +112,8 @@ Derm AI Technical Paper
 <br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=ad0lCfY2-YI) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%203.mp4)
 
 3. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=V8qxyYGxUu8) | [Download Presentation 4 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Sprint/Sprint%203.mp4)
-<br />3a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/Sprint3/DermAI%20Sprint%203.pdf)
-<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/Sprint3/DermAI%20Sprint%203.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br />3a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/DermAI%20Sprint%204.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/PPT/DermAI%20Sprint%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br />3c. [Sprint 4 Front-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/frontend) | [Sprint 4 Back-End Source Code](https://github.com/htmw/2024S-Thunder-Bubbies/tree/backend) 
 <br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=BSwjvc9H4sg) | [Download Demo Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/VideoDemo/Video%20demo%203.mp4)
 
@@ -131,7 +131,7 @@ Derm AI Technical Paper
 #### Sprint 3
 1. [[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
 #### Sprint 4
-1. [[Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/burndown%20chart%203.png) | [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
+1. [[Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/sprint%204%20burndown.png) | [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Sprint%203%20completed.png)
 
 ### Team Working Agreement
 
