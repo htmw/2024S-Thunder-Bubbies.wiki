@@ -64,9 +64,9 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 ### Project Design
 <p>Application Screens</p>
 <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/UI%20Design/introduction%20screen.jpeg" width="250" alt="Login Screen"> <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/UI%20Design/homepage%20screen.jpeg" width="250" alt="Login Screen">
-<img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/UI%20Design/feedback%20screen.jpeg" width="250" alt="Login Screen">
-
-
+<img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/UI%20Design/detection%20screen.jpeg" width="250" alt="Login Screen">
+<img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/UI%20Design/doctors%20screen.jpeg " width="250" alt="Login Screen">
+<img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/UI%20Design/feedback%20screen.jpeg " width="250" alt="Login Screen">
 
 ### Languages and Tools
 
@@ -85,7 +85,6 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="120" height="120"/>&nbsp;
 
 
-For icons please refer - https://devicon.dev 
  
 ***
 # Derm AI - Final Artifacts
