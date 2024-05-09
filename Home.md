@@ -172,4 +172,4 @@ Derm AI Technical Paper
 <br />
 [View Test Cases Sprint 3 as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Test%20Cases/testcases%20sprint%203.pdf) | [Download Test Cases Sprint 3  as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Test%20Cases/test%20cases%20sprint%203.xlsx)
 <br />
-[View Test Cases Sprint 4 as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/test%20cases%204.pdf) | [Download Test Cases Sprint 4  as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Test%20Cases/test%20cases%20sprint%203.xlsx)
+[View Test Cases Sprint 4 as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Diagrams/test%20cases%204.pdf) | [Download Test Cases Sprint 4  as Excel Workbook](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/sprint4%20est%20cases%20.xlsx)
