@@ -100,11 +100,9 @@ For icons please refer - https://devicon.dev
 ### Derm AI Final Technical Paper
 [Final Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection-IEEE.docx">Download Final Technical Paper as Word Document</a>
 
-Application Manuals
-<br />
-Derm AI Technical Paper
+Derm AI Sprint 3 Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/DERM%20AI%20Skin%20Disease%20Detection%20Technical%20Paper.pdf) |
-[Download Technical Paper as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Technical%20Paper/DERM%20AI%20Skin%20Disease%20Detection.docx)
+[Download Derm AI Sprint 3 Technical Paper as Word Document](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/Technical%20Paper/DERM%20AI%20Skin%20Disease%20Detection.docx)
 
 ## CS691 - Spring 2024 Deliverables
 
