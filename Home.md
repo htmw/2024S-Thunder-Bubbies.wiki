@@ -140,7 +140,8 @@ Derm AI Technical Paper
 4. [Watch Retrospective 4](https://www.youtube.com/watch?v=1dH--MKCUqo) | [Download Retrospective 4 Video](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Videos/Retrospective/retrospective%204.mp4)
 
 ### Sprint Burndown Charts and Completed Tasks
-
+#### Sprint 1
+[Sprint 1 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Documentations/sprint%201%20tasks.jpeg)
 #### Sprint 2
 1. [[Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/burndown%20image.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/project%20backlog.jpeg)
 #### Sprint 3
