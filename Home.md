@@ -43,7 +43,7 @@ DermAI is a next-generation mobile Application that is designed to keep easy to 
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-Thunder-Bubbies/blob/main/Team%20members/6.jpeg?raw=true" width="250"><br />
-      Kushal Arya Neela(<a href="mailto:kn71972n@pace.edu">kn71972n@pace.edu</a>)(<a href="mailto:Kushal.neela@gmail.com">Kushal.neela@gmail.com</a>)      Front-end Developer
+      Kushal Arya Neela(<a href="mailto:kn71972n@pace.edu">kn71972n@pace.edu</a>)(<a href="mailto:Kushal.neela@gmail.com">Kushal.neela@gmail.com</a>)      Full Stack Developer
     </td>
   </tr>
   <tr>
